@@ -1,0 +1,6 @@
+VERSION=1
+BASE_URL=https://cdn.jsdelivr.net/gh/panagola/ad-assets@main/ads/
+
+# DEL | adKey
+# UPD | adKey | [imageName] | [imageUrl] | [appName] | [flags] | [TOP|MIX|LOW]
+# NEW | adKey | imageName   | [imageUrl] | appName   | flags   | [TOP|MIX|LOW]
