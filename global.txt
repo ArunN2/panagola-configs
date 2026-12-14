@@ -7,6 +7,5 @@ shapepuzzle : STD_BIG_ADS;N
 
 imarblefree : STD_BIG_ADS;Y
 sudoku : STD_BIG_BOT_SML_BOT;N
-colorpuzzle,pictris,wordict : STD_TOP_ADS;Y
+colorpuzzle,pictris,wordict,hindujigsaw : STD_TOP_ADS;Y
 mappuzzle : STD_BOT_ADS;Y
-hindujigsaw : STD_TOP_ADS;N
